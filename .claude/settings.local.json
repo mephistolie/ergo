@@ -1,0 +1,6 @@
+{
+  "enabledMcpjsonServers": [
+    "android-debug-bridge-mcp"
+  ],
+  "enableAllProjectMcpServers": true
+}
