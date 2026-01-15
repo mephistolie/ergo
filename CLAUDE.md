@@ -5,7 +5,8 @@ repository.
 
 ## Project Overview
 
-Ergo is a Kotlin Multiplatform project targeting Android, built with Compose Multiplatform.
+Ergo is a Kotlin Multiplatform VPN / Proxy client targeting Android, built with Compose Multiplatform.
+Core is (sing-box)[https://github.com/SagerNet/sing-box].
 The project uses Gradle as its build system with Kotlin DSL.
 
 **Package:** `proxy.ergo`

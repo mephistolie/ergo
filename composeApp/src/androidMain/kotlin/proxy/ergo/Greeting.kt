@@ -1,9 +1,12 @@
 package proxy.ergo
 
-class Greeting {
-    private val platform = getPlatform()
+import io.nekohasekai.libbox.Libbox
 
-    fun greet(): String {
-        return "Hello, ${platform.name}!"
-    }
+class Greeting {
+
+  private val platform = getPlatform()
+
+  fun greet(): String {
+    return "sing-box version: ${Libbox.version()}"
+  }
 }

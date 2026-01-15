@@ -2,10 +2,15 @@
   "permissions": {
     "allow": [
       "WebFetch(domain:sing-box.sagernet.org)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
       "Bash(awk:*)",
-      "Bash(done)",
-      "Bash(./gradlew :composeApp:compileDebugKotlinAndroid:*)",
-      "Bash(find composeApp/src/androidMain/kotlin/proxy/ergo/singbox/config -name \"*.kt\" -exec sh -c 'awk \"\"length > 80 {print \\\\\"\"$1:\\\\\"\" NR \\\\\"\":\\\\\"\" length\\(\\\\$0\\); exit}\"\" \"\"$1\"\"' _ {} ;)"
+      "Bash(go:*)",
+      "Bash(adb:*)",
+      "Bash(make:*)",
+      "Bash(ls:*)",
+      "Bash(./gradlew:*)",
+      "mcp__mobile-mcp__mobile_list_available_devices"
     ]
   },
   "enableAllProjectMcpServers": true,

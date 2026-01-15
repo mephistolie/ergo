@@ -15,11 +15,12 @@ kotlin {
             jvmTarget.set(JvmTarget.JVM_11)
         }
     }
-    
+
     sourceSets {
         androidMain.dependencies {
             implementation(compose.preview)
             implementation(libs.androidx.activity.compose)
+            implementation(files("libs/libbox.aar"))
         }
         commonMain.dependencies {
             implementation(compose.runtime)
