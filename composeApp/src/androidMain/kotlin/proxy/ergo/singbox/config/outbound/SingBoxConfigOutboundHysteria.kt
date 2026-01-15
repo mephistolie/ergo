@@ -120,6 +120,9 @@ data class SingBoxConfigOutboundHysteria(
   @SerialName("network_type")
   override val networkType: List<SingBoxConfigNetworkType>? = null,
 
+  @SerialName("fallback_network_type")
+  override val fallbackNetworkType: List<SingBoxConfigNetworkType>? = null,
+
   @SerialName("fallback_delay")
   override val fallbackDelay: String? = null,
 ) : SingBoxConfigOutbound, SingBoxConfigDialFields

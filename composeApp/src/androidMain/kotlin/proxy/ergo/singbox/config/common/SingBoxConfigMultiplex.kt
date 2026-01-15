@@ -36,7 +36,7 @@ sealed interface SingBoxConfigMultiplex {
     override val enabled: Boolean? = null,
 
     @SerialName("protocol")
-    val protocol: SingBoxConfigSniffProtocol? = null,
+    val protocol: Protocol? = null,
 
     @SerialName("max_connections")
     val maxConnections: Int? = null,

@@ -43,5 +43,7 @@ interface SingBoxConfigDialFields {
 
   val networkType: List<SingBoxConfigNetworkType>?
 
+  val fallbackNetworkType: List<SingBoxConfigNetworkType>?
+
   val fallbackDelay: String?
 }

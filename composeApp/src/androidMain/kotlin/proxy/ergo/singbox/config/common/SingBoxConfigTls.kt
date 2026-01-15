@@ -84,6 +84,12 @@ sealed interface SingBoxConfigTls {
     @SerialName("key_path")
     val keyPath: String? = null,
 
+    @SerialName("kernel_tx")
+    val kernelTx: String? = null,
+
+    @SerialName("kernel_rx")
+    val kernelRx: String? = null,
+
     @SerialName("acme")
     val acme: Acme? = null,
 
@@ -156,8 +162,8 @@ sealed interface SingBoxConfigTls {
     @Serializable
     enum class ClientAuthentication {
 
-      @SerialName("none")
-      None,
+      @SerialName("no")
+      No,
 
       @SerialName("request")
       Request,
