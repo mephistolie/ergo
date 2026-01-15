@@ -42,7 +42,9 @@ sealed interface SingBoxConfigDomainResolver {
   ) : SingBoxConfigDomainResolver
 
   private object Serializer :
-    JsonContentPolymorphicSerializer<SingBoxConfigDomainResolver>(SingBoxConfigDomainResolver::class) {
+    JsonContentPolymorphicSerializer<SingBoxConfigDomainResolver>(
+      SingBoxConfigDomainResolver::class,
+    ) {
 
     override fun selectDeserializer(
       element: JsonElement,

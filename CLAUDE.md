@@ -67,6 +67,9 @@ Exception is serialized models. In this case
 - Companion object must be placed at end of the class / interface body.
 - Prefer comprehensive objects naming still not too big.
 - Do not use name for companion object.
+- Always specify class of properties and functions without brackets.
+- Always use named arguments in constructor calls.
+- Keep imports clean.
 
 # Imports
 - Use only explicit imports.

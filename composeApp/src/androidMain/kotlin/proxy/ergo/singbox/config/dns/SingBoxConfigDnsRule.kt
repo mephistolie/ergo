@@ -116,7 +116,8 @@ sealed interface SingBoxConfigDnsRule {
     val networkIsConstrained: Boolean? = null,
 
     @SerialName("network_interface_address")
-    val networkInterfaceAddress: Map<SingBoxConfigNetworkType, List<String>>? = null,
+    val networkInterfaceAddress:
+      Map<SingBoxConfigNetworkType, List<String>>? = null,
 
     @SerialName("default_interface_address")
     val defaultInterfaceAddress: List<String>? = null,
@@ -177,8 +178,9 @@ sealed interface SingBoxConfigDnsRule {
     }
   }
 
-  private object Serializer :
-    JsonContentPolymorphicSerializer<SingBoxConfigDnsRule>(SingBoxConfigDnsRule::class) {
+  private object Serializer : JsonContentPolymorphicSerializer<SingBoxConfigDnsRule>(
+    baseClass = SingBoxConfigDnsRule::class,
+  ) {
     override fun selectDeserializer(
       element: JsonElement,
     ): DeserializationStrategy<SingBoxConfigDnsRule> {

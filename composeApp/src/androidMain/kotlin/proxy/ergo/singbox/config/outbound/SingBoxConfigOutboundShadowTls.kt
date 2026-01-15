@@ -111,6 +111,6 @@ data class SingBoxConfigOutboundShadowTls(
     V2,
 
     @SerialName("3")
-    V3
+    V3,
   }
 }

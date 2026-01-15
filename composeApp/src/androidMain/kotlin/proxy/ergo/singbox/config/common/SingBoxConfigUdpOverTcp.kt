@@ -41,7 +41,9 @@ sealed interface SingBoxConfigUdpOverTcp {
   }
 
   private object Serializer :
-    JsonContentPolymorphicSerializer<SingBoxConfigUdpOverTcp>(SingBoxConfigUdpOverTcp::class) {
+    JsonContentPolymorphicSerializer<SingBoxConfigUdpOverTcp>(
+      SingBoxConfigUdpOverTcp::class,
+    ) {
 
     override fun selectDeserializer(
       element: JsonElement,

@@ -38,7 +38,10 @@ sealed interface SingBoxConfigStringOrArray {
     override val descriptor: SerialDescriptor =
       buildClassSerialDescriptor("SingBoxConfigStringOrArray")
 
-    override fun serialize(encoder: Encoder, value: SingBoxConfigStringOrArray) {
+    override fun serialize(
+      encoder: Encoder,
+      value: SingBoxConfigStringOrArray,
+    ) {
       when (value) {
         is Primitive -> encoder.encodeString(value.value)
         is Array -> encoder.encodeSerializableValue(
@@ -53,7 +56,11 @@ sealed interface SingBoxConfigStringOrArray {
 
       return when (val element = decoder.decodeJsonElement()) {
         is JsonPrimitive -> Primitive(element.content)
-        is JsonArray -> Array(element.mapNotNull { value -> value.jsonPrimitive.contentOrNull })
+        is JsonArray -> Array(
+          element.mapNotNull { value ->
+            value.jsonPrimitive.contentOrNull
+          },
+        )
         is JsonObject,
         JsonNull -> error("Illegal json format")
       }

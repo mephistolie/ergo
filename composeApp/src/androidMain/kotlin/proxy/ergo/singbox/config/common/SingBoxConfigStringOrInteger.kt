@@ -24,11 +24,17 @@ sealed interface SingBoxConfigStringOrInteger {
   ) : SingBoxConfigStringOrInteger
 
   private object Serializer :
-    JsonContentPolymorphicSerializer<SingBoxConfigStringOrInteger>(SingBoxConfigStringOrInteger::class) {
+    JsonContentPolymorphicSerializer<SingBoxConfigStringOrInteger>(
+      SingBoxConfigStringOrInteger::class,
+    ) {
 
     override fun selectDeserializer(
       element: JsonElement,
     ): DeserializationStrategy<SingBoxConfigStringOrInteger> =
-      if (element.jsonPrimitive.isString) Integer.serializer() else Str.serializer()
+      if (element.jsonPrimitive.isString) {
+        Integer.serializer()
+      } else {
+        Str.serializer()
+      }
   }
 }

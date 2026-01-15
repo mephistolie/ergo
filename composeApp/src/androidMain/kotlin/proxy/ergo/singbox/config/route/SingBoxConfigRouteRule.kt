@@ -196,12 +196,15 @@ sealed interface SingBoxConfigRouteRule {
 
       @SerialName("and")
       And,
+
       @SerialName("or")
       Or,
     }
   }
 
-  private object Serializer : JsonContentPolymorphicSerializer<SingBoxConfigRouteRule>(SingBoxConfigRouteRule::class) {
+  private object Serializer : JsonContentPolymorphicSerializer<SingBoxConfigRouteRule>(
+    baseClass = SingBoxConfigRouteRule::class,
+  ) {
 
     override fun selectDeserializer(
       element: JsonElement,
