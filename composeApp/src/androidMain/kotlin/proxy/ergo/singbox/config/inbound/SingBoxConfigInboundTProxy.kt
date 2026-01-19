@@ -8,7 +8,7 @@ import proxy.ergo.singbox.config.common.SingBoxConfigListenFields
 import proxy.ergo.singbox.config.common.SingBoxConfigNetwork
 
 @Serializable
-@SerialName("redirect")
+@SerialName("tproxy")
 data class SingBoxConfigInboundTProxy(
 
   @SerialName("tag")

@@ -1,0 +1,12 @@
+<resources>
+    <string name="notification_channel_platform_status_name">Platform status</string>
+    <string name="notification_channel_platform_status_description">Notifications about current connection status</string>
+
+    <string name="notification_channel_platform_events_name">Platform events</string>
+    <string name="notification_channel_platform_events_description">Platform events notifications.</string>
+
+    <string name="start">Start</string>
+    <string name="starting">Starting</string>
+    <string name="active">Active</string>
+    <string name="stop">Stop</string>
+</resources>

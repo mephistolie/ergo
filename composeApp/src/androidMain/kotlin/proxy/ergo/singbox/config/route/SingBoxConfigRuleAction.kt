@@ -98,7 +98,7 @@ sealed interface SingBoxConfigRuleAction {
   ) : NonFinal
 
   @Serializable
-  @SerialName("sniff")
+  @SerialName("resolve")
   data class Resolve(
 
     @SerialName("outbound")

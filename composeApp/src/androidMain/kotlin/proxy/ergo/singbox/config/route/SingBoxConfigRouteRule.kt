@@ -23,7 +23,7 @@ sealed interface SingBoxConfigRouteRule {
 
   val type: String?
 
-  val action: String?
+  val action: SingBoxConfigRuleAction?
 
   @Serializable
   data class Default(
@@ -140,7 +140,7 @@ sealed interface SingBoxConfigRouteRule {
     val invert: Boolean? = null,
 
     @SerialName("action")
-    override val action: String? = null,
+    override val action: SingBoxConfigRuleAction? = null,
   ) : SingBoxConfigRouteRule {
 
     override val type: String? = null
@@ -180,13 +180,13 @@ sealed interface SingBoxConfigRouteRule {
     val invert: Boolean? = null,
 
     @SerialName("action")
-    override val action: String? = null,
+    override val action: SingBoxConfigRuleAction? = null,
   ) : SingBoxConfigRouteRule {
 
     @SerialName("type")
     override val type: String = TYPE
 
-    companion object Companion {
+    companion object {
 
       const val TYPE = "logical"
     }

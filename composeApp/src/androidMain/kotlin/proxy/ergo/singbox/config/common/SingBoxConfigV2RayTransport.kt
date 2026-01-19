@@ -32,7 +32,7 @@ sealed interface SingBoxConfigV2RayTransport {
     val pingTimeout: String? = null,
   ) : SingBoxConfigV2RayTransport {
 
-    companion object Companion {
+    companion object {
 
       const val TYPE = "http"
     }
@@ -51,7 +51,7 @@ sealed interface SingBoxConfigV2RayTransport {
     val earlyDataHeaderName: String? = null,
   ) : SingBoxConfigV2RayTransport {
 
-    companion object Companion {
+    companion object {
 
       const val TYPE = "ws"
     }
@@ -61,7 +61,7 @@ sealed interface SingBoxConfigV2RayTransport {
   @SerialName(Quic.TYPE)
   class Quic : SingBoxConfigV2RayTransport {
 
-    companion object Companion {
+    companion object {
 
       const val TYPE = "quic"
     }
@@ -80,7 +80,7 @@ sealed interface SingBoxConfigV2RayTransport {
     val permitWithoutStream: Boolean? = null,
   ) : SingBoxConfigV2RayTransport {
 
-    companion object Companion {
+    companion object {
 
       const val TYPE = "grpc"
     }
@@ -97,7 +97,7 @@ sealed interface SingBoxConfigV2RayTransport {
     val headers: Map<String, String>? = null,
   ) : SingBoxConfigV2RayTransport {
 
-    companion object Companion {
+    companion object {
 
       const val TYPE = "httpupgrade"
     }
