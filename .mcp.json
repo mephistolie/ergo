@@ -1,16 +1,16 @@
 {
   "mcpServers": {
-    "android-debug-bridge": {
+    "context7": {
       "command": "npx",
-      "args": ["android-debug-bridge-mcp"]
+      "args": ["-y", "@upstash/context7-mcp"]
     },
     "mobile-mcp": {
       "command": "npx",
       "args": ["-y", "@mobilenext/mobile-mcp@latest"]
     },
-    "context7": {
+    "android-debug-bridge": {
       "command": "npx",
-      "args": ["-y", "@upstash/context7-mcp"]
+      "args": ["android-debug-bridge-mcp"]
     }
   }
 }

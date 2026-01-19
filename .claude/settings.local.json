@@ -1,20 +1,35 @@
 {
   "permissions": {
     "allow": [
+      "WebSearch",
       "WebFetch(domain:sing-box.sagernet.org)",
       "WebFetch(domain:github.com)",
       "WebFetch(domain:raw.githubusercontent.com)",
-      "Bash(awk:*)",
-      "Bash(go:*)",
-      "Bash(adb:*)",
-      "Bash(make:*)",
+      "Bash(echo:*)",
       "Bash(ls:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(unzip:*)",
+      "Bash(awk:*)",
+      "Bash(git clone:*)",
+      "Bash(git checkout:*)",
+      "Bash(git fetch:*)",
+      "Bash(git describe:*)",
+      "Bash(make:*)",
+      "Bash(go:*)",
+      "Bash(java:*)",
+      "Bash(javap:*)",
+      "Bash(jar -tf:*)",
+      "Bash(adb:*)",
       "Bash(./gradlew:*)",
-      "mcp__mobile-mcp__mobile_list_available_devices"
+      "Skill(compile-libbox-android)",
+      "mcp__github__get_file_contents",
+      "mcp__mobile-mcp__mobile_list_available_devices",
     ]
   },
-  "enableAllProjectMcpServers": true,
   "enabledMcpjsonServers": [
-    "android-debug-bridge-mcp"
+    "context7",
+    "mobile-mcp",
+    "android-debug-bridge"
   ]
 }
